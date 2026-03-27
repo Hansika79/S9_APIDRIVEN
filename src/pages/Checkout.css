@@ -1,0 +1,84 @@
+/* FULL SCREEN CENTER WRAPPER */
+.checkout-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #000000, #111111);
+  padding: 40px;
+}
+
+/* GLASS CARD */
+.glass-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid gold;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+  color: gold;
+}
+
+/* TITLES */
+.checkout-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.section-title {
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+/* FORM GRID */
+.address-form {
+  display: grid;
+  gap: 18px;
+}
+
+/* INPUTS + SELECT */
+.address-form input,
+.address-form select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid gold;
+  background: rgba(0, 0, 0, 0.6);
+  color: gold;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.address-form input:focus,
+.address-form select:focus {
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+/* CENTER BUTTON WRAPPER */
+.confirm-btn {
+  display: block;              /* Needed to center */
+  margin: 35px auto 0 auto;    /* Perfect center */
+  padding: 14px 40px;
+  min-width: 220px;            /* Clean size */
+
+  background: black;
+  color: gold;
+
+  border: 1px solid gold;
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+
+  transition: all 0.3s ease;
+}
+
+.confirm-btn:hover {
+  background: gold;
+  color: black;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+  transform: translateY(-3px);
+}
